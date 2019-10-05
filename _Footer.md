@@ -1,1 +1,0 @@
-![uml](https://github.com/amir-996/Amirkhan/blob/master/uml_view.png)
